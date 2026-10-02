@@ -191,19 +191,22 @@ El estilo visual de DragBits se inspira en tres referencias principales:
 
   > _Referencia estética de Pixel Car Racer para el diseño general de los autos._
   >
-  > `![Diseño de autos](ruta/a/imagen2.png)`
+  ><img width="283" height="581" alt="image" src="https://github.com/user-attachments/assets/a914c9ee-2835-4413-b68c-83892bc81081" />
+
 
 - **Gran Turismo 7:** inspira el diseño del mapa/menú principal desde el cual se navega entre las distintas zonas del juego (carreras, tiendas, multijugador).
 
   > _Referencia de Gran Turismo 7 para la lógica que será aplicada en el mapa, iconos que al cliquear enviarán a una zona o lugar en específico._
   >
-  > `![Referencia mapa GT7](ruta/a/imagen3.png)`
+  > <img width="517" height="290" alt="image" src="https://github.com/user-attachments/assets/30fd3af7-154f-4681-ade3-a5c551a01744" />
+
 
 - **Need For Speed:** se usará para la estética general del HUD y la paleta de colores del juego.
 
   > _Referencia del HUD de Need For Speed Unbound utilizada como guía para el estilo propio._
   >
-  > `![Referencia HUD NFS](ruta/a/imagen4.png)`
+  > <img width="302" height="218" alt="image" src="https://github.com/user-attachments/assets/e23b9c0b-456c-487e-9b68-b4463daccae6" />
+
 
 **Enlaces:**
 
@@ -214,23 +217,27 @@ El estilo visual de DragBits se inspira en tres referencias principales:
 
 > _Generado mediante IA, será el estilo general utilizado para los vehículos._
 >
-> `![Boceto vehículo](ruta/a/imagen5.png)`
+> <img width="287" height="192" alt="image" src="https://github.com/user-attachments/assets/91e8e26d-b4de-463b-9e56-c91f2cc2622a" />
 
 > _Generado mediante IA, se utilizará como una referencia para el diseño de las pistas, con la diferencia que será más largo y no se priorizará detalles como anuncios._
 >
-> `![Boceto pista](ruta/a/imagen6.png)`
+> <img width="517" height="269" alt="image" src="https://github.com/user-attachments/assets/6c0fa30f-bca8-4d63-8622-28b2539d0b72" />
+
 
 > _Generado mediante IA, muestra la información que dará el HUD, mostrando velocidad, RPM, marcha y el nitro disponible._
 >
-> `![Boceto HUD](ruta/a/imagen7.png)`
+> <img width="517" height="344" alt="image" src="https://github.com/user-attachments/assets/399fa383-a0ab-47b9-8416-1705151f0146" />
+
 
 > _Generado mediante IA, es el estilo que poseerá el mapa. La pista es para las carreras legales, la avenida para las ilegales, la tienda de vehículos para adquirir vehículos nuevos, la tienda genérica para mejoras y el estacionamiento para el modo multijugador. Los iconos serán más representativos para cada parte, además de que esas zonas resaltarán sobre el resto._
 >
-> `![Boceto mapa](ruta/a/imagen8.png)`
+> <img width="517" height="290" alt="image" src="https://github.com/user-attachments/assets/5cd8b918-c0d0-4d9b-af01-9c75a3e47adc" />
+
 
 Tomando como referencia estos bocetos, se desarrolló un esquema simple y propio sobre cómo estará organizado la pantalla del juego:
 
-> `![Esquema de pantalla del juego](ruta/a/imagen9.png)`
+> <img width="451" height="252" alt="image" src="https://github.com/user-attachments/assets/41742df9-c959-452b-ac96-bb003a028a21" />
+
 
 - El semáforo de largada será colocado en el centro superior para que sea visible y no estorbe, y luego de finalizada la secuencia de luces e iniciada la carrera, desaparecerá.
 - El HUD estará abajo a la derecha con colores que resalten sobre la pista para visualizar mejor. Al lado del velocímetro estará la posición de la palanca de cambios; sobre el indicador de velocidad, en colores rojo/amarillo/verde, se indicarán las RPM, y la barra superior azul/celeste indicará el nitro con su capacidad.
