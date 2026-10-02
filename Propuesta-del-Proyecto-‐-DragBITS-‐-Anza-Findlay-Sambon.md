@@ -186,8 +186,8 @@ El estilo visual de DragBits se inspira en tres referencias principales:
 - **Pixel Car Racer:** define la estética general del juego: vista lateral 2D, pixel art, y la estructura de las carreras.
 
   > _Referencia de Pixel Car Racer, utilizada para la estética general y la vista de la cámara._
-  >
-  > `![Referencia Pixel Car Racer](ruta/a/imagen1.png)`
+
+  ><img width="396" height="222" alt="image" src="https://github.com/user-attachments/assets/385cab3a-8699-4cd7-ae72-3757d9887c60" />
 
   > _Referencia estética de Pixel Car Racer para el diseño general de los autos._
   >
