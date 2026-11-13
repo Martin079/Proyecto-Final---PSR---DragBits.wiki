@@ -39,7 +39,7 @@ DragBits es un juego de carreras de picadas en 2D con un estilo pixel art inspir
 
 El objetivo del presente proyecto es desarrollar "DragBits", un videojuego de carreras de autos (carreras de picadas / drag racing), ambientado en una vista lateral 2D con estética pixel art, en la línea de títulos como Pixel Car Racer. El desarrollo se realizará en lenguaje Java 21, sobre el entorno de desarrollo IntelliJ IDEA, utilizando el framework LibGDX 1.14.2 para el manejo de gráficos, lógica de juego y recursos.
 
-A diferencia de los juegos de carreras tradicionales, DragBits propone un sistema de control manual de la aceleración y del cambio de marchas mediante el uso del embrague, exigiendo al jugador mayor precisión y atención para lograr mejores tiempos de carrera, en lugar de depender de una caja de cambios automática.
+A diferencia de los juegos de carreras tradicionales, DragBits propone un sistema de control manual de la aceleración y de los cambios de marcha mediante el uso manual del embrague y las flechas, exigiendo al jugador mayor precisión y atención para lograr mejores tiempos de carrera, en lugar de depender de una caja de cambios automática.
 
 El juego tendrá un modo multijugador en red local y un desarrollo que aplicará todos los conocimientos adquiridos durante la cursada de 6to año, abarcando materias como Programación sobre Redes, Desarrollo de Sistemas y Administración de Sistemas y Redes.
 
@@ -48,7 +48,7 @@ El juego tendrá un modo multijugador en red local y un desarrollo que aplicará
 #### 1.2.1 Alcance mínimo
 - Mapa básico con una zona única de carreras, una tienda genérica para mejoras, y zona para multijugador.
 - Carreras completamente funcionales.
-- Sistema de cambio de marcha funcional con errores de cambio.
+- Sistema de cambio de marcha manual funcional mediante flechas y embrague.
 - Un auto otorgado al inicio.
 - Tres bots rivales en cada tipo de carrera con un único nivel de dificultad.
 - Mejoras de aceleración, velocidad máxima y nitro incluidas.
@@ -61,7 +61,7 @@ El juego tendrá un modo multijugador en red local y un desarrollo que aplicará
 - Más de tres autos adquiribles por el jugador.
 - Cinco rivales en cada tipo de carrera con tres niveles de dificultad.
 - Un jefe final.
-- Categorías de mejora de aceleración, velocidad máxima, tracción, nitro, potencia del nitro y caja de cambios.
+- Categorías de mejora de aceleración, velocidad máxima, tracción, nitro y potencia del nitro.
 - HUD y menús detallados y con estilo único.
 - Sonidos para los autos y música de fondo.
 - Mini tutorial para explicar el cambio de marcha, funciones y mejoras.
@@ -107,7 +107,7 @@ El juego tendrá un modo multijugador en red local y un desarrollo que aplicará
 2. Al iniciar por primera vez contará con un auto básico sin mejoras; en caso de que el jugador inicie cuando ya adquirió un auto, se mostrará el mismo.
 3. En el mapa aparecerá un icono clickeable para entrar a cada tipo de carrera; al elegir se mostrarán los rivales desbloqueados y la elección del nivel de dificultad.
 4. Cuando el jugador esté listo tocará un botón que dará inicio a la secuencia de luces y cuando finalice se largará la carrera.
-5. El jugador acelerará (tecla **S**) y cambiará de marcha de forma simultánea: para cambiar de marcha es necesario presionar el embrague (**espacio**) y, con las flechas del teclado, "mover" la palanca de cambios siguiendo una combinación específica de direcciones (por ejemplo, de punto muerto a primera: flecha izquierda y luego flecha arriba). Si el jugador comete tres errores de cambio durante una carrera, se romperá la caja de cambios: se pierde de forma instantánea la carrera y debe pagarse la reparación del vehículo.
+5. El jugador acelerará (tecla S) y cambiará de marcha de forma simultánea: para cambiar de marcha es necesario presionar el embrague (espacio) y, con las flechas del teclado, realizar el cambio de marcha de forma manual. Las combinaciones de cambio son las siguientes:
 
    Las combinaciones de cambio son las siguientes:
 
@@ -124,14 +124,12 @@ El juego tendrá un modo multijugador en red local y un desarrollo que aplicará
 6. Se tomará quien cruza la línea de meta primero para dar al ganador y, adicionalmente, se validará tomando el menor tiempo de largada a meta.
    - **A.** Si el jugador gana la carrera obtendrá dinero o experiencia (según el tipo de carrera) que será acorde al rival y la dificultad, además de un bonus por ganarle al rival por primera vez.
    - **B.** Si el jugador pierde o abandona la carrera desde el menú de pausa, no se otorgará ninguna recompensa.
-   - **C.** Si el jugador falla demasiadas veces al pasar el cambio (tres errores máximos) se romperá la caja de cambios y se le cobrará una tarifa por el arreglo.
 7. Para adquirir mejoras se accederá a la tienda de mejoras de forma igual que se accede a las carreras. Dentro habrá un árbol de mejoras para cada área; algunas solo se desbloquearán a cierto nivel, y el jugador elegirá qué mejora comprar. Las mejoras son las siguientes:
    - **A. Aceleración:** disminuye el tiempo que tarda el auto en alcanzar la velocidad máxima.
    - **B. Velocidad máxima:** aumenta la velocidad máxima del vehículo.
    - **C. Tracción:** disminuye el efecto de patinaje provocado por la aceleración.
    - **D. Nitro:** mejora la capacidad (duración/cantidad de uso) del nitro.
    - **E. Potencia del nitro:** mejora la potencia o el impulso que otorga el nitro.
-   - **F. Caja de cambios:** disminuye el margen de error al realizar los cambios de marcha, pero aumenta su costo de reparación.
 
    Cabe destacar que si el nivel de aceleración es muy alto en relación con la tracción, el auto patinará; por lo tanto, será necesario mejorar también la tracción para aprovechar una aceleración elevada.
 
@@ -141,8 +139,7 @@ El juego tendrá un modo multijugador en red local y un desarrollo que aplicará
 11. Similar al tipo de carrera, el jugador tendrá una sección que al tocar lo enviará al modo multijugador, dentro será de la siguiente forma:
     1. Elegirá a qué jugador desafiar entre la lista de los jugadores en línea. El otro jugador decidirá si acepta o no el reto.
     2. Estarán disponibles todos los autos del juego (incluyendo los rivales). Todos los autos serán iguales en función del rendimiento, se podrá elegir entre todos los disponibles en el juego. De este modo se pone a prueba la habilidad del jugador para cambiar de marcha.
-    3. El sistema de falla al pasar un cambio perjudica en la velocidad final y no destruye la caja de cambios.
-    4. *(A definir)* Al finalizar una carrera se otorga o resta puntos según si gana o pierde, afectando esto a un ranking global con todos los usuarios.
+    3. *(A definir)* Al finalizar una carrera se otorga o resta puntos según si gana o pierde, afectando esto a un ranking global con todos los usuarios.
 12. Para salir, el jugador tendrá un botón arriba a la derecha que lo enviará al escritorio.
 
 ### 2.2 Técnicas de trabajo
